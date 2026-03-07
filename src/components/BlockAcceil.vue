@@ -21,8 +21,8 @@ const publicPath = process.env.BASE_URL;
         <div class="hero-buttons accueil-boutons">
           <a
             class="btn-primary"
-            :href="`${publicPath}cv/monCV.pdf`"
-            download="monCV.pdf"
+            :href="`${publicPath}cv/FREDERIC_Eizrah_CV_freelance_.pdf`"
+            download="FREDERIC_Eizrah_CV_freelance_.pdf"
           >
             <span class="btn-icon">📄</span>
             {{ t("home.downloadCV") }}
