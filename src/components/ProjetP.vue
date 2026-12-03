@@ -36,9 +36,25 @@ import image2D from "@/assets/construire_maison.jpg";
 import aipic from "@/assets/ai.jpg";
 import fanampy from "@/assets/3dev.jpg";
 import santemada from "@/assets/santemada.png";
+import africaMark from "@/assets/africa-mark.png";
+import aiEntrepreneur from "@/assets/aientrepreneur.png";
 const { t } = useI18n();
 
 const projetPerso = computed(() => [
+  {
+    titre: t("projects.items.devAfrica.title"),
+    description: t("projects.items.devAfrica.description"),
+    technos: ["React", "Django", "PostgreSQL"],
+    lienGit: "https://github.com/Eizrah/hackaton_cadev.git",
+    image: africaMark,
+  },
+  {
+    titre: t("projects.items.agentEntrepreneur.title"),
+    description: t("projects.items.agentEntrepreneur.description"),
+    technos: ["React","FastAPI","SQLite"],
+    lienGit: "https://github.com/HasimbolaMariel/MULTI-AGENT-ENTREPRENEUR.git",
+    image: aiEntrepreneur,
+  },
   {
     titre: t("projects.items.ecommerceApp.title"),
     description: t("projects.items.ecommerceApp.description"),
@@ -46,13 +62,7 @@ const projetPerso = computed(() => [
     lienGit: "https://github.com/Eizrah/projet-final-declic-Lv3",
     image: lgImage,
   },
-  {
-    titre: t("projects.items.ecommerceSiteFront.title"),
-    description: t("projects.items.ecommerceSiteFront.description"),
-    technos: ["VueJs", "TailwindCss"],
-    lienGit: "https://github.com/Eizrah/EcommerveFront/",
-    image: lgImage,
-  },
+
   {
     titre: t("projects.items.ecommerceSiteBack.title"),
     description: t("projects.items.ecommerceSiteBack.description"),
@@ -88,6 +98,7 @@ const projetPerso = computed(() => [
     lienGit: "https://github.com/Eizrah/SanteMada.git",
     image: santemada,
   },
+  
 ]);
 </script>
 

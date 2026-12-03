@@ -1,19 +1,16 @@
 export default {
     mounted(el, binding) {
+        const className = binding.value || 'animate-fade-in-up';
         const options = {
             root: null,
-            threshold: 0.15,
+            threshold: 0,
         };
 
         const observer = new IntersectionObserver((entries) => {
             entries.forEach((entry) => {
                 if (entry.isIntersecting) {
-                    el.classList.add(binding.value || 'animate-fade-in-up');
-                    // Optional: If we want it to run only once, uncomment the next line
-                    // observer.unobserve(el);
-                } else {
-                    // Removes the class when looking away, so it re-animates on return
-                    el.classList.remove(binding.value || 'animate-fade-in-up');
+                    el.classList.add(className);
+                    observer.unobserve(el);
                 }
             });
         }, options);

@@ -30,13 +30,7 @@
       </li>
       <li class="toggle-mobile">
         <div class="toggle-group-mobile">
-          <button
-            class="theme-btn"
-            @click="toggleTheme"
-            :title="isDarkMode ? 'Mode clair' : 'Mode sombre'"
-          >
-            <span class="theme-icon">{{ isDarkMode ? "☀️" : "🌙" }}</span>
-          </button>
+          <ThemeSwitch />
           <button class="lang-btn" @click="toggleLocale">
             <span class="flag">{{ locale === "fr" ? "🇬🇧" : "🇫🇷" }}</span>
             <span class="lang-text">{{ locale === "fr" ? "EN" : "FR" }}</span>
@@ -45,13 +39,7 @@
       </li>
     </ul>
     <div class="nav-actions">
-      <button
-        class="theme-btn"
-        @click="toggleTheme"
-        :title="isDarkMode ? 'Mode clair' : 'Mode sombre'"
-      >
-        <span class="theme-icon">{{ isDarkMode ? "☀️" : "🌙" }}</span>
-      </button>
+      <ThemeSwitch />
       <button class="lang-btn" @click="toggleLocale">
         <span class="flag">{{ locale === "fr" ? "🇬🇧" : "🇫🇷" }}</span>
         <span class="lang-text">{{ locale === "fr" ? "EN" : "FR" }}</span>
@@ -165,29 +153,7 @@ ul li a:hover {
   gap: 0.75rem;
 }
 
-/* Theme Toggle Button */
-.theme-btn {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 42px;
-  height: 42px;
-  border: 1px solid var(--border-color);
-  border-radius: 12px;
-  background: transparent;
-  cursor: pointer;
-  transition: all 0.3s ease;
-}
-
-.theme-btn:hover {
-  background: rgba(0, 217, 255, 0.1);
-  border-color: var(--accent-cyan);
-  transform: scale(1.05);
-}
-
-.theme-icon {
-  font-size: 1.25rem;
-}
+/* Theme Toggle Button styles live in ThemeSwitch.vue */
 
 /* Language Toggle Button */
 .lang-btn {
@@ -295,10 +261,9 @@ ul li a:hover {
 <script setup>
 import { ref } from "vue";
 import { useI18n } from "@/i18n";
-import { useTheme } from "@/theme";
+import ThemeSwitch from "./block/ThemeSwitch.vue";
 
 const { t, locale, toggleLocale } = useI18n();
-const { isDarkMode, toggleTheme } = useTheme();
 
 const isMenuOpen = ref(false);
 

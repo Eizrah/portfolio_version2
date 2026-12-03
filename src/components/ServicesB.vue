@@ -43,18 +43,18 @@ import { useI18n } from "@/i18n";
 const { t } = useI18n();
 
 const services = [
-  {
-    key: "webDev",
-    icon: `<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-      <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
-      <line x1="8" y1="21" x2="16" y2="21"/>
-      <line x1="12" y1="17" x2="12" y2="21"/>
-      <polyline points="7 8 5 10 7 12"/>
-      <polyline points="17 8 19 10 17 12"/>
-      <line x1="14" y1="7" x2="10" y2="13"/>
-    </svg>`,
-    techs: ["Vue.js", "JavaScript", "Django", "Python"],
-  },
+  // {
+  //   key: "webDev",
+  //   icon: `<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  //     <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+  //     <line x1="8" y1="21" x2="16" y2="21"/>
+  //     <line x1="12" y1="17" x2="12" y2="21"/>
+  //     <polyline points="7 8 5 10 7 12"/>
+  //     <polyline points="17 8 19 10 17 12"/>
+  //     <line x1="14" y1="7" x2="10" y2="13"/>
+  //   </svg>`,
+  //   techs: ["Vue.js", "JavaScript", "Django", "Python"],
+  // },
   {
     key: "mobileDev",
     icon: `<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
@@ -62,7 +62,7 @@ const services = [
       <line x1="12" y1="18" x2="12" y2="18"/>
       <path d="M9 6h6"/>
     </svg>`,
-    techs: ["Flutter", "Dart", "SQLite"],
+    techs: ["Flutter", "Dart","Firebase"],
   },
   {
     key: "desktopDev",
@@ -71,7 +71,7 @@ const services = [
       <line x1="8" y1="21" x2="16" y2="21"/>
       <line x1="12" y1="17" x2="12" y2="21"/>
     </svg>`,
-    techs: ["Java", "Python", "CustomTkinter"],
+    techs: ["Java", "Python", "CustomTkinter","CustomTkinter"],
   },
   {
     key: "frontend",
@@ -91,7 +91,7 @@ const services = [
       <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/>
       <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
     </svg>`,
-    techs: ["Django", "Python", "MySQL", "SQLite"],
+    techs: ["Django", "Python", "MySQL", "PostgreSQL","LLM Integration","RAG","LangChain"],
   },
   {
     key: "umlModeling",

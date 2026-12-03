@@ -94,6 +94,10 @@ const skills = [
   { name: "MySQL" },
   { name: "SQLite" },
   { name: "UML" },
+  { name: "LLM Integration" },
+  { name: "Prompt Engineering" },
+  { name: "RAG" },
+  { name: "LangChain" },
 ];
 
 const currentImageIndex = ref(0);

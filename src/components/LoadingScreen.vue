@@ -24,6 +24,9 @@
 
 <script setup>
 import { ref, onMounted, defineEmits } from "vue";
+import { useTheme } from "@/theme";
+
+useTheme();
 
 const emit = defineEmits(["loaded"]);
 
@@ -53,7 +56,13 @@ onMounted(() => {
   left: 0;
   width: 100%;
   height: 100%;
-  background: linear-gradient(135deg, #0a0a0f 0%, #1a1a2e 50%, #0f0f1a 100%);
+  background: linear-gradient(
+    135deg,
+    var(--bg-primary) 0%,
+    var(--bg-secondary) 50%,
+    var(--bg-primary) 100%
+  );
+  transition: background 0.3s ease;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -73,7 +82,12 @@ onMounted(() => {
 .logo-text {
   font-size: 3rem;
   font-weight: 800;
-  background: linear-gradient(135deg, #00d9ff 0%, #8b5cf6 50%, #00d9ff 100%);
+  background: linear-gradient(
+    135deg,
+    var(--accent-cyan) 0%,
+    var(--accent-purple) 50%,
+    var(--accent-cyan) 100%
+  );
   background-size: 200% auto;
   -webkit-background-clip: text;
   background-clip: text;
@@ -91,16 +105,20 @@ onMounted(() => {
 .loading-letter {
   font-size: 1.5rem;
   font-weight: 600;
-  color: #00d9ff;
+  color: var(--accent-cyan);
   opacity: 0;
   animation: pulse 1.5s ease-in-out infinite;
   text-shadow: 0 0 10px rgba(0, 217, 255, 0.5);
 }
 
+:global(body.light-mode) .loading-letter {
+  text-shadow: 0 0 10px rgba(8, 145, 178, 0.25);
+}
+
 .loading-bar {
   width: 250px;
   height: 4px;
-  background: rgba(255, 255, 255, 0.1);
+  background: var(--border-color);
   border-radius: 2px;
   overflow: hidden;
   margin: 0 auto 1rem;
@@ -108,15 +126,19 @@ onMounted(() => {
 
 .loading-progress {
   height: 100%;
-  background: linear-gradient(90deg, #00d9ff, #8b5cf6);
+  background: linear-gradient(90deg, var(--accent-cyan), var(--accent-purple));
   border-radius: 2px;
   transition: width 0.15s ease-out;
   box-shadow: 0 0 10px rgba(0, 217, 255, 0.5);
 }
 
+:global(body.light-mode) .loading-progress {
+  box-shadow: 0 0 10px rgba(8, 145, 178, 0.3);
+}
+
 .loading-percent {
   font-size: 0.875rem;
-  color: rgba(255, 255, 255, 0.6);
+  color: var(--text-secondary);
   font-family: monospace;
 }
 

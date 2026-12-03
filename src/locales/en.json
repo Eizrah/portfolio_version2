@@ -8,15 +8,15 @@
   },
   "home": {
     "greeting": "Hello, I'm FREDERIC Eizrah",
-    "title": "Fullstack & Mobile Developer",
+    "title": "Fullstack & Mobile Developer | Software Design & AI Integration",
     "downloadCV": "Download my CV",
     "contactMe": "Contact Me"
   },
   "about": {
     "title": "About Me",
     "subtitle": "Computer science graduate, specialized in fullstack web and mobile development",
-    "paragraph1": "Holding a bachelor's degree, I am currently pursuing a Master's degree at Barikadimy University. I am a Fullstack Web Developer, using Vue.js for the frontend and Django for the backend.",
-    "paragraph2": "I am also a mobile developer with Flutter. Thanks to training at DCLIC, I also have solid foundations in modeling (UML).",
+    "paragraph1": "Fullstack web and mobile developer, currently pursuing a Master’s degree (M2) in Software Engineering, I build useful, maintainable applications designed for the long term. What sets my approach apart from quick, ad-hoc coding is upfront UML modeling. Structuring workflows, roles, and architectures before writing the first line of code allows me to deliver solid, scalable foundations.",
+    "paragraph2": "I also integrate AI agents into my projects to provide smooth, relevant, and practical user interactions in everyday use—creating natural, reliable, and business-oriented conversational experiences.",
     "skills": "Technical Skills"
   },
   "projects": {
@@ -51,6 +51,14 @@
       "santemada": {
         "title": "SantéMada",
         "description": "Mobile health application developed with Flutter, aimed at facilitating access to health information and services in Madagascar."
+      },
+      "devAfrica": {
+        "title": "DevAfrica",
+        "description": "Community platform dedicated to developers: Stack Overflow-style Q&A, built-in messaging, language/tech learning, and an integrated AI assistant to explain lessons or chat."
+      },
+      "agentEntrepreneur": {
+        "title": "Entrepreneur Agent",
+        "description": "AI agent supporting business creation in Madagascar: detailed local market research plan, competitor and potential customer analysis, and improvement recommendations."
       }
     }
   },
@@ -104,7 +112,7 @@
       },
       "backend": {
         "title": "Backend Development",
-        "description": "Setting up RESTful APIs and solid backend systems with Django and Python, including MySQL and SQLite database management."
+        "description": "Setting up RESTful APIs and solid backend systems with Django and Python, including database management and the implementation of AI agents."
       },
       "umlModeling": {
         "title": "UML & Merise Modeling",

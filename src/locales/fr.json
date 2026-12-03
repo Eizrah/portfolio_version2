@@ -8,15 +8,15 @@
   },
   "home": {
     "greeting": "Bonjour, je suis FREDERIC Eizrah",
-    "title": "Developpeur Fullstack & Mobil",
+    "title": "Developpeur Fullstack & Mobile | Conception Logicielle & IA",
     "downloadCV": "Telecharger mon CV",
     "contactMe": "Me Contacter"
   },
   "about": {
     "title": "À propos de moi",
     "subtitle": "Diplômé en informatique, spécialisé en developpement web fullstack et mobile",
-    "paragraph1": "Titulaire d'une licence, je suis actuellement en Master 1 à l'université de Barikadimy. Je suis développeur Web Fullstack, utilisant Vue.js pour le frontend et Django pour le backend.",
-    "paragraph2": "Je suis également développeur mobile avec Flutter. Grâce à une formation chez DCLIC, j'ai aussi de solides bases en modélisation (UML).",
+    "paragraph1": "Développeur web fullstack et mobile, actuellement en Master 2 en Génie Logiciel, je conçois des applications utiles, maintenables et pensées sur le long terme.Ce qui distingue ma démarche du simple codage rapide, c'est la modélisation en amont avec UML. Structurer les flux, les rôles et les architectures avant d'écrire la première ligne de code me permet de livrer des bases solides et évolutives.",
+    "paragraph2": "J'intègre également des agents IA dans mes projets afin d'offrir des interactions fluides, pertinentes et utiles aux utilisateurs dans leurs usages quotidiens pour avoir des échanges naturels, fiables et orientés métier.",
     "skills": "Compétences technique"
   },
   "projects": {
@@ -51,6 +51,14 @@
       "santemada": {
         "title": "SantéMada",
         "description": "Application mobile de santé développée avec Flutter, destinée à faciliter l'accès aux informations et services de santé à Madagascar."
+      },
+      "devAfrica": {
+        "title": "DevAfrica",
+        "description": "Plateforme communautaire dédiée aux développeurs : Q&R façon Stack Overflow, messagerie intégrée, apprentissage de langages/technos et assistant IA pour expliquer les leçons ou discuter."
+      },
+      "agentEntrepreneur": {
+        "title": "Agent Entrepreneur",
+        "description": "Agent IA accompagnant la création d'entreprise à Madagascar : plan détaillé d'étude du marché local, analyse des concurrents et clients potentiels, et pistes d'amélioration."
       }
     }
   },
@@ -104,7 +112,7 @@
       },
       "backend": {
         "title": "Développement Backend",
-        "description": "Mise en place d'API RESTful et de systèmes backend solides avec Django et Python, incluant la gestion de bases de données MySQL et SQLite."
+        "description": "Mise en place d'API RESTful et de systèmes backend solides avec Django et Python, incluant la gestion de bases de données et la mise en place d'agent IA "
       },
       "umlModeling": {
         "title": "Modélisation UML & Merise",

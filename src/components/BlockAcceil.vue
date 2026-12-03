@@ -63,7 +63,7 @@ const publicPath = process.env.BASE_URL;
       <div class="hero-image-container">
         <div class="hero-image-glow"></div>
         <img
-          src="@/assets/sans_fond.webp"
+          src="@/assets/newImg.png"
           alt="photo de profil"
           class="hero-image accueil-photo"
         />
@@ -317,6 +317,7 @@ const publicPath = process.env.BASE_URL;
   width: 280px;
   height: 280px;
   object-fit: cover;
+  object-position: center top;
   border-radius: 50%;
   border: 3px solid var(--accent-cyan);
   box-shadow: 0 0 40px rgba(0, 217, 255, 0.3);
